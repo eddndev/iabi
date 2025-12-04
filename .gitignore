@@ -1,0 +1,32 @@
+# --- Build Output ---
+build/
+bin/
+lib/
+out/
+
+# --- Executables ---
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# --- CMake (In-source builds protection) ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+*.ninja
+.ninja_deps
+.ninja_log
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.pdb
+*.ilk
+*.user
